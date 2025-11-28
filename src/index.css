@@ -1,0 +1,33 @@
+
+@import "tailwindcss";
+
+.nav-link {
+  @apply text-gray-700 dark:text-gray-300 hover:text-[#0ea5e9] dark:hover:text-[#0ea5e9] transition;
+}
+
+.mobile-link {
+  @apply block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out;
+}
+html {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+
+
+* {
+  font-family: "Montserrat", sans-serif;
+}
